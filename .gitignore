@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+paper_state.json
+*.tmp
+.env
