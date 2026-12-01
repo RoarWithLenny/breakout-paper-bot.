@@ -1,0 +1,16 @@
+SIMPLE PAPER BOT
+
+One breakout strategy on BTC/USD, ETH/USD, EUR/USD and GBP/USD.
+Simulated starting balance: 1,000 USDT.
+Risk per position: 0.5% of available cash.
+Maximum open positions: 3.
+
+No exchange or broker accounts, API keys, wallets or real orders.
+
+Run once: python simple_paper_bot.py --once
+Run continuously: python simple_paper_bot.py
+
+Python 3.10+ required. Standard library only.
+Crypto prices: Kraken public OHLC.
+FX prices: Yahoo Finance public chart feed (unofficial; availability may vary).
+This is paper trading only. Costs and slippage are not modelled.
