@@ -1,0 +1,14 @@
+services:
+  - type: worker
+    name: simple-paper-bot
+    runtime: python
+    plan: starter
+    buildCommand: "echo 'No third-party dependencies'"
+    startCommand: "python simple_paper_bot.py"
+    envVars:
+      - key: PAPER_STATE_FILE
+        value: /var/data/paper_state.json
+    disk:
+      name: paper-bot-data
+      mountPath: /var/data
+      sizeGB: 1
